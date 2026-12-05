@@ -10,8 +10,7 @@
 
 **currently**
 
-- context engineering and harness engineering across llm ecosystems
-- building with claude agent sdk, openai agents sdk, opencode sdk
+- automating research @ paradigma[dot]inc
 
 **projects**
 
